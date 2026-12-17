@@ -226,7 +226,7 @@ form textarea{min-height:130px;resize:vertical;}
   }
   .nav-links a{padding:12px 14px;border-radius:10px;}
   .nav-links.open{display:flex;}
-  .hamburger{display:block;}
+  .hamburger{display:block;min-width:44px;min-height:44px;}
   .grid.two,.grid.three,.res-list{grid-template-columns:1fr;}
   .photo-strip{grid-template-columns:1fr 1fr;}
   .gallery{columns:2;}
